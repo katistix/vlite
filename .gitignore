@@ -1,0 +1,7 @@
+# Compiled output
+vlite
+*.o
+*.out
+
+# macOS files
+.DS_Store
